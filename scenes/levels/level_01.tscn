@@ -1,3 +1,57 @@
 [gd_scene format=3 uid="uid://f8aqmldl2n25"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j28rk"]
+size = Vector2(20, 648)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m802k"]
+size = Vector2(1148, 22)
+
 [node name="Level_01" type="Node2D" unique_id=519842142]
+
+[node name="Wall_Left" type="StaticBody2D" parent="." unique_id=1341436132]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall_Left" unique_id=1126485892]
+position = Vector2(8.999999, 323.99997)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_j28rk")
+
+[node name="ColorRect" type="ColorRect" parent="Wall_Left" unique_id=1767232468]
+offset_right = 20.0
+offset_bottom = 648.0
+
+[node name="Wall_Right" type="StaticBody2D" parent="." unique_id=1262051189]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall_Right" unique_id=1570227339]
+position = Vector2(1148.9999, 325)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_j28rk")
+
+[node name="ColorRect" type="ColorRect" parent="Wall_Right" unique_id=1798495245]
+offset_left = 1136.0
+offset_top = 1.0
+offset_right = 1156.0
+offset_bottom = 649.0
+
+[node name="Wall_Top" type="StaticBody2D" parent="." unique_id=997189906]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall_Top" unique_id=1185300221]
+position = Vector2(580, 12)
+shape = SubResource("RectangleShape2D_m802k")
+
+[node name="ColorRect" type="ColorRect" parent="Wall_Top" unique_id=896814680]
+offset_left = 5.0
+offset_top = -4.0
+offset_right = 1155.0
+offset_bottom = 26.0
+
+[node name="Wall_Bottom" type="StaticBody2D" parent="." unique_id=1192123584]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall_Bottom" unique_id=1641802735]
+position = Vector2(573, 639)
+shape = SubResource("RectangleShape2D_m802k")
+
+[node name="ColorRect" type="ColorRect" parent="Wall_Bottom" unique_id=1431181101]
+offset_left = 4.0
+offset_top = 619.0
+offset_right = 1154.0
+offset_bottom = 649.0
